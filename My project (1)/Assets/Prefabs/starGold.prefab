@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5853040282160562012}
   - component: {fileID: 6600715914428642298}
   - component: {fileID: -414153976028752145}
+  - component: {fileID: 1943748135252221174}
   m_Layer: 0
   m_Name: starGold
   m_TagString: Star
@@ -136,3 +137,18 @@ EdgeCollider2D:
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
+--- !u!114 &1943748135252221174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6622337579284218437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e29954dd18a964142b220960eaf3daa6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScrollingBackground
+  scrollingObject: 1
+  despawn: 0
+  speed: 3

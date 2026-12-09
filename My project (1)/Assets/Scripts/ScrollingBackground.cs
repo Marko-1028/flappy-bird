@@ -2,6 +2,11 @@ using UnityEngine;
 
 public class ScrollingBackground : MonoBehaviour
 {
+    [SerializeField] bool scrollingObject;
+    [SerializeField] bool despawn;
+    public float speed = 3f;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -11,6 +16,12 @@ public class ScrollingBackground : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if(scrollingObject)
+        {
+            transform.position += Vector3.left * speed * Time.deltaTime;
+        }
     }
+
+
+
 }

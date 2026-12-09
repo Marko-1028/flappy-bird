@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7390170988876374891}
   - component: {fileID: 5322673227995277154}
+  - component: {fileID: 5237421083506140429}
   m_Layer: 0
   m_Name: rockGrass
   m_TagString: Ground
@@ -89,6 +90,21 @@ SpriteRenderer:
   m_Size: {x: 1.08, y: 2.39}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &5237421083506140429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2601984725169452116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e29954dd18a964142b220960eaf3daa6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScrollingBackground
+  scrollingObject: 1
+  despawn: 0
+  speed: 3

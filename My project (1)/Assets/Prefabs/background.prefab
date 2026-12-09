@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2759391432530857640}
   - component: {fileID: 6751550584766583385}
+  - component: {fileID: 3698024111846276434}
   m_Layer: 0
   m_Name: background
   m_TagString: Untagged
@@ -92,3 +93,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &3698024111846276434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6668351596201097761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e29954dd18a964142b220960eaf3daa6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScrollingBackground
+  scrollingObject: 1
+  despawn: 0
+  speed: 3
