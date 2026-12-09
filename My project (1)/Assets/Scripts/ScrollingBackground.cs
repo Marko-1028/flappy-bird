@@ -7,7 +7,7 @@ public class ScrollingBackground : MonoBehaviour
     [SerializeField] bool despawn;
     [SerializeField] bool spike;
     [SerializeField] bool pickUp;
-    public float speed = 3f;
+    public float speed = 2f;
     
     
 
