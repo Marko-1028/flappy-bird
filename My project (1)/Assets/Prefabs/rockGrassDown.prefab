@@ -107,4 +107,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScrollingBackground
   scrollingObject: 1
   despawn: 0
+  spike: 1
   speed: 3

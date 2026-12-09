@@ -1,11 +1,15 @@
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class ScrollingBackground : MonoBehaviour
 {
     [SerializeField] bool scrollingObject;
     [SerializeField] bool despawn;
+    [SerializeField] bool spike;
+    [SerializeField] bool pickUp;
     public float speed = 3f;
-
+    
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,6 +23,11 @@ public class ScrollingBackground : MonoBehaviour
         if(scrollingObject)
         {
             transform.position += Vector3.left * speed * Time.deltaTime;
+        }
+
+        if(despawn)
+        {
+            //Destroy(GameObject);
         }
     }
 
