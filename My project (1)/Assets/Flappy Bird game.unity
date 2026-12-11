@@ -3592,11 +3592,6 @@ MonoBehaviour:
   log: {fileID: 344818153}
   deathScreen: {fileID: 300259395}
   hasDied: 0
---- !u!4 &1277475125 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2636154386754342685, guid: ed907d5f572b2524faa67f1f9414db72, type: 3}
-  m_PrefabInstance: {fileID: 6527609340682640864}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1286727189 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8999140608707477875, guid: e22c74cec2b32584391fcadcef22efca, type: 3}
@@ -5851,7 +5846,6 @@ Transform:
   m_Children:
   - {fileID: 1702514671}
   - {fileID: 1863765375}
-  - {fileID: 1277475125}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2049477557
@@ -6563,15 +6557,15 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 2041366455}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2636154386754342685, guid: ed907d5f572b2524faa67f1f9414db72, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 3.0434
       objectReference: {fileID: 0}
     - target: {fileID: 2636154386754342685, guid: ed907d5f572b2524faa67f1f9414db72, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.38000005
+      value: -1.1638501
       objectReference: {fileID: 0}
     - target: {fileID: 2636154386754342685, guid: ed907d5f572b2524faa67f1f9414db72, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6926,6 +6920,7 @@ SceneRoots:
   m_Roots:
   - {fileID: 1713537562}
   - {fileID: 2041366455}
+  - {fileID: 6527609340682640864}
   - {fileID: 4430264297799426720}
   - {fileID: 1105066652}
   - {fileID: 1217619984}
