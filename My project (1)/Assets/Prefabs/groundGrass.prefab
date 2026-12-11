@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1637216691730746124}
   - component: {fileID: 4900874176311484466}
   - component: {fileID: -1561695778183033417}
+  - component: {fileID: -7485653697625610524}
   m_Layer: 0
   m_Name: groundGrass
   m_TagString: Ground
@@ -107,4 +108,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ScrollingBackground
   scrollingObject: 1
   despawn: 0
+  spike: 0
+  pickUp: 0
   speed: 3
+--- !u!114 &-7485653697625610524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8999140608707477875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77b92eb335ab60e42a25cdbb3152e1ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LoopingBackground
+  backgroundPrefab: {fileID: 6668351596201097761, guid: 4a61b75c67d384b48ad4b2a24216d08c, type: 3}
+  groundPrefab: {fileID: 8999140608707477875}

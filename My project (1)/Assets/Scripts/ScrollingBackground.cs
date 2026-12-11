@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UIElements;
 
@@ -7,6 +8,7 @@ public class ScrollingBackground : MonoBehaviour
     [SerializeField] bool despawn;
     [SerializeField] bool spike;
     [SerializeField] bool pickUp;
+ 
     public float speed = 2f;
     
     
@@ -25,12 +27,21 @@ public class ScrollingBackground : MonoBehaviour
             transform.position += Vector3.left * speed * Time.deltaTime;
         }
 
-        if(despawn)
+        //if(despawn)
         {
             //Destroy(GameObject);
         }
+
+        //if(transform.position.x = 32)
+        {
+            
+            
+        }
+
+        
     }
 
+    
 
 
 }

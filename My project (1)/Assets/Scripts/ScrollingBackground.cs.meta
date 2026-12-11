@@ -1,2 +1,15 @@
 fileFormatVersion: 2
 guid: e29954dd18a964142b220960eaf3daa6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - backgroundPrefab: {fileID: 6668351596201097761, guid: 4a61b75c67d384b48ad4b2a24216d08c, type: 3}
+  - groundPrefab: {fileID: 8999140608707477875, guid: e22c74cec2b32584391fcadcef22efca, type: 3}
+  - despawnPosition: {instanceID: 0}
+  - spawnPosition: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
