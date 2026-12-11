@@ -5,18 +5,22 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    [SerializeField] int Score = 0;
+    public int Score = 0;
     [SerializeField] TextMeshProUGUI log;
     public GameObject deathScreen;
     public bool hasDied = false;
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.gameObject.CompareTag("Coin"))
         {
             Score += 1;
-            log.text = "" + Score;
-            Destroy(gameObject);
+            Destroy(collision.gameObject);
+
+            if (log != null)
+            {
+                log.text = " " + Score;
+            }
         }
 
         if (collision.gameObject.CompareTag("Ground"))
