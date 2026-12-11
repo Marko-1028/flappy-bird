@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Star
   - Ground
+  - Coin
   layers:
   - Default
   - TransparentFX
