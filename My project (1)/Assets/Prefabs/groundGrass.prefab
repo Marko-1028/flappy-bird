@@ -110,7 +110,7 @@ MonoBehaviour:
   despawn: 0
   spike: 0
   pickUp: 0
-  speed: 3
+  speed: 6
 --- !u!114 &-7485653697625610524
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -125,3 +125,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LoopingBackground
   backgroundPrefab: {fileID: 6668351596201097761, guid: 4a61b75c67d384b48ad4b2a24216d08c, type: 3}
   groundPrefab: {fileID: 8999140608707477875}
+  backgroundPrefabTransform: {fileID: 0}
+  groundPrefabTransform: {fileID: 0}

@@ -109,4 +109,4 @@ MonoBehaviour:
   despawn: 0
   spike: 1
   pickUp: 0
-  speed: 3
+  speed: 6
