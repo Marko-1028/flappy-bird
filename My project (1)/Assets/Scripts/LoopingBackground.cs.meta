@@ -6,6 +6,8 @@ MonoImporter:
   defaultReferences:
   - backgroundPrefab: {fileID: 6668351596201097761, guid: 4a61b75c67d384b48ad4b2a24216d08c, type: 3}
   - groundPrefab: {fileID: 8999140608707477875, guid: e22c74cec2b32584391fcadcef22efca, type: 3}
+  - backgroundPrefabTransform: {fileID: 2759391432530857640, guid: 4a61b75c67d384b48ad4b2a24216d08c, type: 3}
+  - groundPrefabTransform: {fileID: 1637216691730746124, guid: e22c74cec2b32584391fcadcef22efca, type: 3}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 
