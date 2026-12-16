@@ -39,6 +39,6 @@ public class GameManager : MonoBehaviour
 
     public void MainMenu()
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("Flappy Bird game");
     }
 }
