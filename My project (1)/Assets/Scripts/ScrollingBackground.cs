@@ -24,7 +24,7 @@ public class ScrollingBackground : MonoBehaviour
     {
         if(scrollingObject)
         {
-            transform.position += Vector3.left * 3f * Time.deltaTime;
+            transform.position += Vector3.left * 3.5f * Time.deltaTime;
         }
 
         //if(despawn)
