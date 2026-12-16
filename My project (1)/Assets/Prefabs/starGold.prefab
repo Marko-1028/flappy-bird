@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 6600715914428642298}
   - component: {fileID: -414153976028752145}
   - component: {fileID: 1943748135252221174}
+  - component: {fileID: 6846700367769524960}
   m_Layer: 0
   m_Name: starGold
-  m_TagString: Star
+  m_TagString: Coin
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -29,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 6.3218994, y: 0.044730663, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2, y: 1.2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -124,15 +125,25 @@ EdgeCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -0.195, y: 0}
-  - {x: 0.195, y: 0}
+  - {x: 0.14192079, y: 0.041875616}
+  - {x: 0.18634465, y: 0.048219725}
+  - {x: 0.08404003, y: 0.091971025}
+  - {x: -0.00034464043, y: 0.18492573}
+  - {x: -0.08213851, y: 0.09478389}
+  - {x: -0.19648047, y: 0.06630444}
+  - {x: -0.13086292, y: -0.05901074}
+  - {x: -0.10463091, y: -0.17150685}
+  - {x: 0.014667386, y: -0.15121251}
+  - {x: 0.10829794, y: -0.1623566}
+  - {x: 0.12593971, y: -0.043330997}
+  - {x: 0.18905503, y: 0.049630083}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
@@ -153,4 +164,20 @@ MonoBehaviour:
   despawn: 0
   spike: 0
   pickUp: 1
-  speed: 6
+  speed: 2
+--- !u!114 &6846700367769524960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6622337579284218437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9041ee5b0ed1d04c969c42fe9f69cbf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  Score: 0
+  log: {fileID: 0}
+  deathScreen: {fileID: 0}
+  hasDied: 0

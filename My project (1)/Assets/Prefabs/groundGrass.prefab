@@ -110,7 +110,7 @@ MonoBehaviour:
   despawn: 0
   spike: 0
   pickUp: 0
-  speed: 6
+  speed: 2
 --- !u!114 &-7485653697625610524
 MonoBehaviour:
   m_ObjectHideFlags: 0

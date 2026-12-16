@@ -9,7 +9,7 @@ public class ScrollingBackground : MonoBehaviour
     [SerializeField] bool spike;
     [SerializeField] bool pickUp;
  
-    public float speed = 6f;
+    [SerializeField] float speed;
     
     
 
