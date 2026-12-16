@@ -421,25 +421,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -8606952518401287419, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: speed
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.69
       objectReference: {fileID: 0}
     - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -21.17
+      value: -20.57
       objectReference: {fileID: 0}
     - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
       propertyPath: m_LocalPosition.z
@@ -477,17 +465,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: rockGrassDown (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 7768388350660787943, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: m_TagString
-      value: Ground
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7768388350660787943, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1412297281}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
 --- !u!1001 &260031905
 PrefabInstance:
@@ -1732,55 +1713,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1286727190}
   m_SourcePrefab: {fileID: 100100000, guid: e22c74cec2b32584391fcadcef22efca, type: 3}
---- !u!1 &804023407 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7768388350660787943, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-  m_PrefabInstance: {fileID: 2035380466}
-  m_PrefabAsset: {fileID: 0}
---- !u!68 &804023408
-EdgeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 804023407}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_EdgeRadius: 0
-  m_Points:
-  - {x: -0.5528422, y: 1.1557928}
-  - {x: 0.12293552, y: -1.222237}
-  - {x: 0.552811, y: 1.1657304}
-  m_AdjacentStartPoint: {x: 0, y: 0}
-  m_AdjacentEndPoint: {x: 0, y: 0}
-  m_UseAdjacentStartPoint: 0
-  m_UseAdjacentEndPoint: 0
 --- !u!1 &826796284 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6622337579284218437, guid: aa4b61e64fd16164896e6cce66bb3042, type: 3}
@@ -2082,41 +2014,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: rockGrass (6)
       objectReference: {fileID: 0}
-    - target: {fileID: 2601984725169452116, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_TagString
-      value: Ground
-      objectReference: {fileID: 0}
-    - target: {fileID: 5237421083506140429, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: speed
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5322673227995277154, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: f371193d28309fe449816884c18122c2, type: 3}
-    - target: {fileID: 5322673227995277154, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5322673227995277154, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_WasSpriteAssigned
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.69
       objectReference: {fileID: 0}
     - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -24.08
+      value: -24.68
       objectReference: {fileID: 0}
     - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2153,10 +2057,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2601984725169452116, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1367021034}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
 --- !u!1001 &904527379
 PrefabInstance:
@@ -4198,55 +4099,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1825253259}
   m_SourcePrefab: {fileID: 100100000, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
---- !u!1 &1342955722 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2601984725169452116, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-  m_PrefabInstance: {fileID: 1672510429}
-  m_PrefabAsset: {fileID: 0}
---- !u!68 &1342955723
-EdgeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1342955722}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_EdgeRadius: 0
-  m_Points:
-  - {x: -0.51507777, y: -1.0200473}
-  - {x: 0.12445256, y: 1.2238387}
-  - {x: 0.51758325, y: -0.8406367}
-  m_AdjacentStartPoint: {x: 0, y: 0}
-  m_AdjacentEndPoint: {x: 0, y: 0}
-  m_UseAdjacentStartPoint: 0
-  m_UseAdjacentEndPoint: 0
 --- !u!1 &1345950599 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8999140608707477875, guid: e22c74cec2b32584391fcadcef22efca, type: 3}
@@ -4309,104 +4161,6 @@ EdgeCollider2D:
   - {x: 3.4018755, y: 0.36470342}
   - {x: 3.6560645, y: 0.16084719}
   - {x: 4.164025, y: -0.04377365}
-  m_AdjacentStartPoint: {x: 0, y: 0}
-  m_AdjacentEndPoint: {x: 0, y: 0}
-  m_UseAdjacentStartPoint: 0
-  m_UseAdjacentEndPoint: 0
---- !u!1 &1367021033 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2601984725169452116, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-  m_PrefabInstance: {fileID: 902147354}
-  m_PrefabAsset: {fileID: 0}
---- !u!68 &1367021034
-EdgeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1367021033}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_EdgeRadius: 0
-  m_Points:
-  - {x: -0.51507777, y: -1.0200473}
-  - {x: 0.12445256, y: 1.2238387}
-  - {x: 0.51758325, y: -0.8406367}
-  m_AdjacentStartPoint: {x: 0, y: 0}
-  m_AdjacentEndPoint: {x: 0, y: 0}
-  m_UseAdjacentStartPoint: 0
-  m_UseAdjacentEndPoint: 0
---- !u!1 &1412297280 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7768388350660787943, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-  m_PrefabInstance: {fileID: 211820970}
-  m_PrefabAsset: {fileID: 0}
---- !u!68 &1412297281
-EdgeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1412297280}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_EdgeRadius: 0
-  m_Points:
-  - {x: -0.5528422, y: 1.1557928}
-  - {x: 0.12293552, y: -1.222237}
-  - {x: 0.552811, y: 1.1657304}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
@@ -4861,41 +4615,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: rockGrass (7)
       objectReference: {fileID: 0}
-    - target: {fileID: 2601984725169452116, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_TagString
-      value: Ground
-      objectReference: {fileID: 0}
-    - target: {fileID: 5237421083506140429, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: speed
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5322673227995277154, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: f371193d28309fe449816884c18122c2, type: 3}
-    - target: {fileID: 5322673227995277154, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5322673227995277154, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_WasSpriteAssigned
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 10.7
       objectReference: {fileID: 0}
     - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -24.08
+      value: -24.68
       objectReference: {fileID: 0}
     - target: {fileID: 7390170988876374891, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4932,10 +4658,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2601984725169452116, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1342955723}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b79001b125bece141a6e4fff3a16177d, type: 3}
 --- !u!1001 &1687627226
 PrefabInstance:
@@ -6441,25 +6164,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -8606952518401287419, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: speed
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.47
       objectReference: {fileID: 0}
     - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -21.17
+      value: -20.57
       objectReference: {fileID: 0}
     - target: {fileID: 2602456055628371414, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6497,17 +6208,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: rockGrassDown (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 7768388350660787943, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      propertyPath: m_TagString
-      value: Ground
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7768388350660787943, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 804023408}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 169e1f30f107db54fb016ae0f27a1c49, type: 3}
 --- !u!1 &2041366454
 GameObject:

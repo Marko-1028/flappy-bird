@@ -9,7 +9,7 @@ public class ScrollingBackground : MonoBehaviour
     [SerializeField] bool spike;
     [SerializeField] bool pickUp;
  
-    [SerializeField] float speed;
+    [SerializeField] float speed = 6f;
     
     
 
@@ -24,7 +24,7 @@ public class ScrollingBackground : MonoBehaviour
     {
         if(scrollingObject)
         {
-            transform.position += Vector3.left * speed * Time.deltaTime;
+            transform.position += Vector3.left * 3f * Time.deltaTime;
         }
 
         //if(despawn)
